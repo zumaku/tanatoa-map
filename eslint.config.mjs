@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Komponen mapcn (vendored, jangan diedit)
+    "components/ui/map.tsx",
   ]),
 ]);
 
